@@ -1,0 +1,24 @@
+name: Mirror to Gitea
+
+on:
+  push:
+    branches: [ "**" ] # Trigger on all branch pushes
+  delete:
+    branches: [ "**" ]
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # Fetch all history
+
+      - name: Push to Gitea
+        uses: wearerequired/git-mirror-action@v1
+        env:
+          SSH_PRIVATE_KEY: ${{ secrets.GITEA_SSH_KEY }}
+        with:
+          source-repo: "git@github.com:${{ github.repository }}.git"
+          destination-repo: "git@gitea.kood.tech:kimhangngo/info-screens.git"
