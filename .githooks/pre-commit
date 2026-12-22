@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+
+exec < /dev/tty || exit 1
+
+read -r -p "Did you use AI? (y/n): " used_ai
+
+case "$used_ai" in
+    [Yy])
+        read -r -p "Did you add it to AI_LOG.md? (y/n): " logged_ai
+
+        case "$logged_ai" in
+            [Yy])
+                echo "AI usage confirmed. Proceeding with commit."
+                exit 0
+                ;;
+            *)
+                echo "Commit aborted. Update and stage AI_LOG.md first."
+                exit 1
+                ;;
+        esac
+        ;;
+    [Nn])
+        echo "Proceeding with commit."
+        exit 0
+        ;;
+    *)
+        echo "Invalid input. Please enter y or n."
+        exit 1
+        ;;
+esac
