@@ -11,6 +11,11 @@
 - **Changed or rejected:** An improvement suggestion to automate the commit check.
 
 ## 3. Typescript Config
-- **Asked**: Can I use typescript while my teammate can continue TS or not and how to setup.
-- **KEPT:**: Concluded that it is possible hence took every detail and step.
+- **Asked:** Can I use typescript while my teammate can continue TS or not and how to setup.
+- **KEPT:** Concluded that it is possible hence took every detail and step.
+- **Changed or rejected:** Nothing.
+
+## 4. Server Setup
+- **Asked:** How to setup a server compatible with Socket.io.
+- **Kept:** All practical steps and logical code.
 - **Changed or rejected:** Nothing.
