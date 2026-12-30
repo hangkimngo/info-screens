@@ -19,3 +19,8 @@
 - **Asked:** How to setup a server compatible with Socket.io.
 - **Kept:** All practical steps and logical code.
 - **Changed or rejected:** Nothing.
+
+## 5. Network options
+- **Asked:** 127.0.0.1 vs 0.0.0.0 vs localhost.
+- **Kept:** localhost.
+- **Changed or rejected:** 127.0.0.1 and 0.0.0.0.
